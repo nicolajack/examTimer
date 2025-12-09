@@ -208,3 +208,7 @@
   font-weight: bold;
   border-color: #5F7470;
 }
+
+#textBox:hover {
+  border-color: #5F7470;
+}

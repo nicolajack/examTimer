@@ -8,7 +8,6 @@ import TextField from '@mui/material/TextField';
 export default function Home() {
   // set default timertitle
   const [timerTitle, setTimerTitle] = useState('final exam timer!');
-  const [notes, setNotes] = useState('add in new notes here');
   const [isEditingTitle, setIsEditingTitle] = useState(false);
 
   const time = new Date();
@@ -66,6 +65,7 @@ export default function Home() {
             multiline
             maxRows={16}
             minRows={16}
+            placeholder="add notes and reminders here..."
           />
         </div>
       </div>
