@@ -1,0 +1,201 @@
+@import url('https://fonts.googleapis.com/css2?family=Special+Gothic+Expanded+One&display=swap');
+
+#page {
+  background-color: #B8BDB5;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  height: 100vh;
+  width: 100vw;
+}
+
+#titleBlock {
+  background-color: #E0E2DB;
+  width: 85%;
+  height: 12vh;
+  border-radius: 50px;
+  filter: drop-shadow(0px 4px 4px #00000025);
+  margin-top: 12vh;
+  text-align: center;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 2rem;
+}
+
+#timerTitle {
+  color: #5F7470;
+  font-size: 7vb;
+  flex: 1;
+  text-align: center;
+  font-family: "Special Gothic Expanded One", sans-serif;
+  font-weight: 100 !important;
+}
+
+#boxes {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 2rem;
+  margin-top: 2rem;
+}
+
+#timerBox, #noteBox {
+  background-color: #E0E2DB;
+  padding: 1.4rem;
+  border-radius: 1rem;
+  min-width: 100px;
+  width: 41.2vw;
+  filter: drop-shadow(0px 4px 4px #00000025);
+  height: 60vh;
+}
+
+#boxTitle {
+  color: #5F7470;
+  text-align: center;
+  font-size: 4.5vb;
+  font-family: "Special Gothic Expanded One", sans-serif;
+  font-weight: 100 !important;
+}
+
+#timer {
+  margin-top: 9vh;
+  color: #889696;
+  font-size: 11vb;
+  font-family: "Special Gothic Expanded One", sans-serif;
+  font-weight: 100 !important;
+}
+
+#buttonBox {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  margin-top: 1.7rem;
+  margin-bottom: 1rem;
+}
+
+#editButton {
+  background-color: #B8BDB5;
+  color: #5F7470;
+  border: none;
+  border-radius: 2rem;
+  padding: .6rem 1.5rem;
+  font-size: 1rem;
+  font-family: Helvetica, sans-serif;
+  cursor: pointer;
+  transition: background 0.2s, box-shadow 0.2s;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+  font-weight: bold;
+}
+
+#editButton3 {
+  background-color: #889696;
+  color: #E0E2DB;
+  border: none;
+  border-radius: 2rem;
+  padding: .6rem 1.5rem;
+  font-size: 1rem;
+  font-family: Helvetica, sans-serif;
+  cursor: pointer;
+  transition: background 0.2s, box-shadow 0.2s;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+  font-weight: bold;
+}
+
+#editButton2 {
+  background-color: #B8BDB5;
+  color: #5F7470;
+  border: none;
+  border-radius: 50%;
+  width: 30px;
+  height: 30px;
+  font-size: 1rem;
+  font-family: Helvetica, sans-serif;
+  cursor: pointer;
+  transition: background 0.2s, box-shadow 0.2s;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+  font-weight: bold;
+  margin: 0.3rem 0.3rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+#buttonBox #editButton:hover, #editButton2:hover {
+  background-color: #889696;
+  color: #B8BDB5;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+}
+
+#input {
+  max-width: 40vw;
+  min-width: 10vw;
+  background-color: #5F7470;
+  color: #E0E2DB;
+  padding: .15rem .5rem;
+  min-height: 40px;
+  border-radius: 4px;
+  outline: none;
+  border: none;
+  line-height: 1.15;
+  box-shadow: 0px 10px 20px -18px;
+  font-family: Helvetica, sans-serif;
+  font-weight: bold;
+}
+
+#input:focus {
+  border-bottom: 4px solid #B8BDB5;
+  border-radius: 4px 4px 2px 2px;
+}
+
+#titleEditButton {
+  background-color: #5F7470;
+  color: #E0E2DB;
+  border: none;
+  border-radius: 50%;
+  width: 44px;
+  height: 44px;
+  font-size: 1.3rem;
+  font-family: Helvetica, sans-serif;
+  cursor: pointer;
+  transition: all 0.25s cubic-bezier(.4,0,.2,1);
+  box-shadow: 0 2px 8px rgba(0,0,0,0.10);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-left: 1.2rem;
+}
+
+#titleEditButton:hover {
+  background-color: #889696;
+  color: #fff;
+  transform: scale(1.08);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+#titleInput {
+  flex: 1;
+  padding: 0.8rem 1.5rem;
+  border: 2px solid #B8BDB5;
+  border-radius: 25px;
+  font-size: 1.2rem;
+  font-family: Helvetica, sans-serif;
+  outline: none;
+  margin-right: 1rem;
+  background: rgba(255,255,255,0.95);
+  color: #5F7470;
+  transition: all 0.25s cubic-bezier(.4,0,.2,1);
+  font-weight: bold;
+}
+
+#titleInput:focus {
+  border: 2px solid #5F7470;
+  background: #fff;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.10);
+}
+
+#editIcon {
+  width: 25px;
+  height: 25px;
+}
