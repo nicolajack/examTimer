@@ -2,6 +2,8 @@
 import styles from "./page.module.css";
 import { useRef, useState, useEffect } from "react";
 import MyTimer from "./components/timer/timer";
+import Box from '@mui/material/Box';
+import TextField from '@mui/material/TextField';
 
 export default function Home() {
   // set default timertitle
@@ -59,10 +61,12 @@ export default function Home() {
 
         <div id={styles.noteBox}>
           <h2 id={styles.boxTitle}>notes and reminders</h2>
-          <p id={styles.notes}>{notes}</p>
-          <div id={styles.editButton}>
-            {/** put button to edit notes here, on click set notes to input */}
-          </div>
+          <TextField
+            id={styles.textBox}
+            multiline
+            maxRows={16}
+            minRows={16}
+          />
         </div>
       </div>
 
